@@ -1,0 +1,5 @@
+Fruits: ['apple', 'banana', 'cherry']
+After changes: ['apple', 'cherry', 'orange']
+All fruits: ['apple', 'cherry', 'mango', 'orange', 'papaya', 'pineapple']
+Common fruits: ['apple']
+All set assertions passed

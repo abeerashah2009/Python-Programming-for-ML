@@ -1,0 +1,11 @@
+Lab 8: Python Data Structures - Dictionaries and Sets
+
+Python version: 3.12.3
+Task 1: Student and book dictionary creation - PASS
+Task 2: Dictionary access, update and new key - PASS
+Task 3: Set creation and manipulation - PASS
+Set add, remove and discard - PASS
+Set union and intersection - PASS
+Dictionary assertions - ALL PASSED
+Set assertions - ALL PASSED
+Python syntax compilation - PASS

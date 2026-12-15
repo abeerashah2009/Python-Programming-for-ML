@@ -1,0 +1,5 @@
+{'title': 'To Kill a Mockingbird', 'author': 'Harper Lee', 'year_published': 1960}
+The author of the book is: Harper Lee
+Updated year: 1961
+Genre: Fiction
+Keys: ['title', 'author', 'year_published', 'genre']
