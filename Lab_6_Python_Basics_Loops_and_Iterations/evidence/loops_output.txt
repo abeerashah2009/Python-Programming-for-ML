@@ -1,0 +1,35 @@
+1
+2
+3
+4
+5
+Count is: 0
+Count is: 1
+Count is: 2
+Count is: 3
+Count is: 4
+Iteration 1 - Number is: 1
+Iteration 2 - Number is: 2
+Iteration 3 - Number is: 3
+Iteration 4 - Number is: 4
+Iteration 5 - Number is: 5
+Start of iteration 1
+Count is: 0
+End of iteration 1
+
+Start of iteration 2
+Count is: 1
+End of iteration 2
+
+Start of iteration 3
+Count is: 2
+End of iteration 3
+
+Start of iteration 4
+Count is: 3
+End of iteration 4
+
+Start of iteration 5
+Count is: 4
+End of iteration 5
+

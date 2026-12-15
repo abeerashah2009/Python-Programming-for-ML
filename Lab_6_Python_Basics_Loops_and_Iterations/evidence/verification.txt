@@ -1,0 +1,9 @@
+Lab 6: Python Basics - Loops and Iterations
+
+Python version: 3.12.3
+Task 1: for loop over list - PASS
+Task 2: while loop - PASS
+Task 3: enumerate and iteration tracking - PASS
+Total output lines: 35
+Python syntax compilation: PASS
+Automated assertions: ALL PASSED
