@@ -1,0 +1,18 @@
+1D array: [1 2 3 4 5]
+2D array:
+[[1 2 3]
+ [4 5 6]]
+Shapes: (5,) (2, 3)
+Sums: 15 21
+Array addition: [5 7 9]
+Array multiplication: [ 4 10 18]
+Array + 10: [11 12 13]
+2D + row:
+[[11 22 33]
+ [14 25 36]]
+First element: 1
+Last element: 5
+Slice 1D array: [2 3 4]
+Slice 2D array:
+ [[2 3]
+ [5 6]]
