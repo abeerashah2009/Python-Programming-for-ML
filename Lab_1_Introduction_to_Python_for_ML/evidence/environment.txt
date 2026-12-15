@@ -1,0 +1,6 @@
+=== PYTHON ===
+Python 3.12.3
+=== LIBRARIES ===
+2.5.5 3.1.2 1.5.2 3.11.2
+=== SCRIPT ===
+print("Hello, ML")
