@@ -1,0 +1,9 @@
+created: ['apple', 'banana', 'cherry']
+after add: ['apple', 'grape', 'banana', 'cherry', 'orange']
+removed banana, popped: cherry ['apple', 'grape', 'orange']
+slice: ['grape', 'orange']
+tuple: ('carrot', 'broccoli', 'spinach')
+first: carrot
+modified list: ['kiwi', 'grape', 'orange']
+TypeError: 'tuple' object does not support item assignment
+tuple unchanged: ('carrot', 'broccoli', 'spinach')

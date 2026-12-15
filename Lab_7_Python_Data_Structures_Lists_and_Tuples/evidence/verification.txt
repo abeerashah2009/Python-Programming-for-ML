@@ -1,0 +1,10 @@
+Lab 7: Python Data Structures - Lists and Tuples
+
+Python version: 3.12.3
+Task 1: List creation and manipulation - PASS
+Task 2: Tuple creation and indexing - PASS
+Task 3: Mutability and immutability - PASS
+List append, insert, remove, pop and slicing - PASS
+Tuple immutability TypeError handling - PASS
+Automated assertions - ALL PASSED
+Python syntax compilation - PASS
