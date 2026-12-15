@@ -1,0 +1,5 @@
+Python: Python 3.12.3
+Interpreter: /home/ubuntu/Python-Programming-for-ML/Lab_3_Python_Basics_Variables_and_Data_Types/venv/bin/python
+Working directory: /home/ubuntu/Python-Programming-for-ML/Lab_3_Python_Basics_Variables_and_Data_Types
+Script: vars.py
+Syntax check: PASSED

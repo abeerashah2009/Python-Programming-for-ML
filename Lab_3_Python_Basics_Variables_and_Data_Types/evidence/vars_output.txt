@@ -1,0 +1,20 @@
+=== TASK 1: DATA TYPES ===
+<class 'int'>
+<class 'float'>
+<class 'str'>
+<class 'bool'>
+
+=== TASK 2: VARIABLE VALUES ===
+Name: Alice
+Age: 25
+PI value: 3.14159
+Is student: True
+
+=== TASK 3.1: IMPLICIT CONVERSION ===
+Result: 30.5
+<class 'float'>
+
+=== TASK 3.2: EXPLICIT CONVERSION ===
+Whole number: 3 <class 'int'>
+Age as a string: 25 <class 'str'>
+Conversion error: invalid literal for int() with base 10: 'abc'
