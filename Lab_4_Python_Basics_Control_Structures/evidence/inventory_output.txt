@@ -1,0 +1,3 @@
+apples are sufficiently stocked
+Restock bananas: Quantity is 5
+oranges are sufficiently stocked
