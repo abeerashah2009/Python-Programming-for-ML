@@ -1,0 +1,10 @@
+Virtual environment structure:
+bin
+include
+lib
+lib64
+pyvenv.cfg
+
+Virtual environment help:
+usage: venv [-h] [--system-site-packages] [--symlinks | --copies] [--clear]
+            [--upgrade] [--without-pip] [--prompt PROMPT] [--upgrade-deps]
