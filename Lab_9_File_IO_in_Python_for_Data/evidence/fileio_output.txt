@@ -1,0 +1,12 @@
+Python is an amazing programming language.
+It is widely used in data science.
+File I/O operations are essential.
+
+Python is an amazing programming language.
+It is widely used in data science.
+File I/O operations are essential.
+Lines read: 3
+The file you are trying to read does not exist.
+sample.txt: read OK
+no_such_file_9f3a.txt: The file does not exist.
+locked.txt: Permission denied.

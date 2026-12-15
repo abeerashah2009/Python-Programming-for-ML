@@ -1,0 +1,14 @@
+Lab 9: File I/O in Python for Data
+
+Python version: 3.12.3
+Task 1: Read entire file - PASS
+Task 1: Read file line by line - PASS
+Line count: 3
+Task 2: Write file - PASS
+Task 2: Append data - PASS
+Output file line count: 3
+Task 3: FileNotFoundError handling - PASS
+Task 3: PermissionError handling - PASS
+Task 3: OSError handling - IMPLEMENTED
+Automated assertions - ALL PASSED
+Python syntax compilation - PASS
