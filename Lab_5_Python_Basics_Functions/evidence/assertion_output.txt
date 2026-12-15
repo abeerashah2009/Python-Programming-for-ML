@@ -1,0 +1,4 @@
+Hello, Alice!
+Hello, Bob!
+25 100
+ok

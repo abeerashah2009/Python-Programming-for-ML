@@ -1,0 +1,6 @@
+Python: Python 3.12.3
+Function definitions: PASS
+Greet calls: PASS
+Square results: 25 and 100
+Assertion: PASS
+Syntax check: PASS
