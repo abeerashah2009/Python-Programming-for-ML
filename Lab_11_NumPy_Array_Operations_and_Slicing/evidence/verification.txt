@@ -1,0 +1,13 @@
+Lab 11: NumPy Array Operations and Slicing
+Python: 3.12.3
+NumPy: 1.26.4
+Task 1.1: Create 3x4 array - PASS
+Task 1.2: Basic multidimensional slicing - PASS
+Task 1.3: Advanced slicing and negative indexing - PASS
+Task 2.1: Vectorized addition and multiplication - PASS
+Task 2.2: Broadcasting - PASS
+Task 3.1: Reshape - PASS
+Task 3.2: Flatten and ravel - PASS
+Task 3.3: Transpose - PASS
+Python syntax compilation - PASS
+All assertions - PASSED
