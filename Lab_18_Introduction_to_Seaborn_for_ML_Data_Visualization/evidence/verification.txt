@@ -1,0 +1,12 @@
+Lab 18: Seaborn Data Visualization
+Python 3.12.3
+NumPy: 2.1.3
+Pandas: 2.2.3
+Matplotlib: 3.9.2
+Seaborn: 0.13.2
+Dataset created: (244, 7)
+-rw-rw-r-- 1 ubuntu ubuntu  18K Dec 16 03:18 box.png
+-rw-rw-r-- 1 ubuntu ubuntu  24K Dec 16 03:18 custom.png
+-rw-rw-r-- 1 ubuntu ubuntu 8.0K Dec 16 03:18 tips.csv
+-rw-rw-r-- 1 ubuntu ubuntu  51K Dec 16 03:18 violin.png
+ALL TASKS PASSED

@@ -1,0 +1,11 @@
+from common import *
+tips = pd.read_csv('tips.csv')
+sns.set_theme(style='whitegrid')
+sns.set_palette('pastel')
+plt.figure(figsize=(8, 6))
+sns.boxplot(x='day', y='total_bill', hue='day', data=tips, legend=False)
+plt.title('Customized Box Plot of Total Bill by Day')
+plt.xlabel('Day of the Week')
+plt.ylabel('Total Bill ($)')
+plt.savefig('custom.png')
+plt.close()
