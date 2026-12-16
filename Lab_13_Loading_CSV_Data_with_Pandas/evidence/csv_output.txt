@@ -1,0 +1,33 @@
+Shape (rows, columns): (20, 4)
+     name   age       city   salary
+0     Ali  28.0    Karachi  52000.0
+1    Sara  34.0     Lahore  61000.0
+2    Omar   NaN  Islamabad  58000.0
+3  Fatima  41.0    Karachi  73000.0
+4  Hassan  29.0        NaN  49000.0
+
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 20 entries, 0 to 19
+Data columns (total 4 columns):
+ #   Column  Non-Null Count  Dtype
+---  ------  --------------  -----
+ 0   name    20 non-null     object
+ 1   age     17 non-null     float64
+ 2   city    18 non-null     object
+ 3   salary  18 non-null     float64
+dtypes: float64(2), object(2)
+memory usage: 772.0+ bytes
+
+Missing values per column:
+name      0
+age       3
+city      2
+salary    2
+dtype: int64
+
+Missing values percentage:
+name       0.0
+age       15.0
+city      10.0
+salary    10.0
+dtype: float64

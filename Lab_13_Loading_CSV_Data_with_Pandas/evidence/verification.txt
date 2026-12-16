@@ -1,0 +1,26 @@
+Lab 13: Loading CSV Data with Pandas
+
+Python: 3.12.3
+Pandas: 2.2.3
+CSV records: 20
+CSV columns: 4
+CSV lines including header: 21
+
+Task 1: PASS - Loaded employees.csv using pd.read_csv().
+Task 2: PASS - Inspected first five rows using head() and column details using info().
+Task 3: PASS - Identified missing values using isnull().sum().
+
+Missing values:
+name: 0
+age: 3
+city: 2
+salary: 2
+
+Missing percentages:
+name: 0.0%
+age: 15.0%
+city: 10.0%
+salary: 10.0%
+
+Automated assertions: PASS
+Python syntax compilation: PASS
