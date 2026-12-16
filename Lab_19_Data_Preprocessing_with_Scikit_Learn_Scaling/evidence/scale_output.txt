@@ -1,0 +1,41 @@
+imports ok
+Original Data:
+    Feature1  Feature2
+0       140       200
+1       150       210
+2       155       215
+3       160       220
+4       165       225
+Scaled Data:
+    Feature1  Feature2
+0 -1.627467 -1.627467
+1 -0.464991 -0.464991
+2  0.116248  0.116248
+3  0.697486  0.697486
+4  1.278724  1.278724
+Original Statistics:
+          Feature1    Feature2
+count    5.000000    5.000000
+mean   154.000000  214.000000
+std      9.617692    9.617692
+min    140.000000  200.000000
+25%    150.000000  210.000000
+50%    155.000000  215.000000
+75%    160.000000  220.000000
+max    165.000000  225.000000
+Scaled Statistics:
+        Feature1  Feature2
+count  5.000000  5.000000
+mean   0.000000  0.000000
+std    1.118034  1.118034
+min   -1.627467 -1.627467
+25%   -0.464991 -0.464991
+50%    0.116248  0.116248
+75%    0.697486  0.697486
+max    1.278724  1.278724
+Population Standard Deviation:
+ Feature1    1.0
+Feature2    1.0
+dtype: float64
+verification passed
+ALL TASKS PASSED

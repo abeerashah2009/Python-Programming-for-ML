@@ -1,0 +1,18 @@
+Lab 19: Data Preprocessing with Scikit-learn - Scaling
+
+Python: 3.12.3
+NumPy: 1.26.4
+Pandas: 2.2.2
+Scikit-learn: 1.5.1
+Matplotlib: 3.9.2
+
+Tasks:
+- Imported required libraries.
+- Created the original DataFrame.
+- Applied StandardScaler.
+- Compared original and scaled statistics.
+- Verified scaled means are approximately zero.
+- Verified population standard deviations are approximately one.
+- Generated original.png and scaled.png.
+
+Result: ALL TASKS PASSED
