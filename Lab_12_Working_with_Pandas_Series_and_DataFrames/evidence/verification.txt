@@ -1,0 +1,23 @@
+Lab 12: Working with Pandas - Series and DataFrames
+
+Python: 3.12.3
+Pandas: 2.2.3
+
+Task 1: PASS
+- Created a Pandas Series from a list.
+- Created a Series with custom indexes.
+
+Task 2: PASS
+- Created a DataFrame from a dictionary.
+- Verified Name, Age, and City columns.
+
+Task 3: PASS
+- Accessed the Name column.
+- Accessed the first row using loc.
+- Modified Alice's Age from 25 to 26.
+- Added the Country column.
+- Verified all Country values are USA.
+
+Script execution: PASS
+Python syntax compilation: PASS
+Automated assertions: PASS

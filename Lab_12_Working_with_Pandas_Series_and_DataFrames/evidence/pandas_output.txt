@@ -1,0 +1,39 @@
+--- Series ---
+0    10
+1    20
+2    30
+3    40
+4    50
+dtype: int64
+--- Series with custom index ---
+a    10
+b    20
+c    30
+d    40
+e    50
+dtype: int64
+--- DataFrame ---
+      Name  Age         City
+0    Alice   25     New York
+1      Bob   30  Los Angeles
+2  Charlie   35      Chicago
+--- Name column ---
+0      Alice
+1        Bob
+2    Charlie
+Name: Name, dtype: object
+--- First row ---
+Name       Alice
+Age           25
+City    New York
+Name: 0, dtype: object
+--- After modifying Age ---
+      Name  Age         City
+0    Alice   26     New York
+1      Bob   30  Los Angeles
+2  Charlie   35      Chicago
+--- After adding Country ---
+      Name  Age         City Country
+0    Alice   26     New York     USA
+1      Bob   30  Los Angeles     USA
+2  Charlie   35      Chicago     USA
