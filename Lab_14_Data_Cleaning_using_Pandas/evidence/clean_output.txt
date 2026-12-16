@@ -1,0 +1,38 @@
+Rows loaded: 8
+
+Missing values before cleaning:
+Name     0
+Age      2
+City     1
+Price    0
+dtype: int64
+
+Duplicate rows: 2
+Rows before dropna: 8 | after: 5
+
+Missing values after fillna:
+Name     0
+Age      0
+City     0
+Price    0
+dtype: int64
+
+Data types:
+Name      object
+Age      float64
+City      object
+Price    float64
+dtype: object
+
+Rows before drop_duplicates: 8 | after: 6
+Duplicates remaining: 0
+Missing values after cleaning: 0
+
+Cleaned data saved to cleaned.csv
+customer_name       age      city  price
+        Alice 30.000000    Lahore   12.0
+          Bob 25.000000   Karachi   15.0
+        Carol 30.833333 Islamabad   20.0
+         Dave 40.000000   Unknown   18.0
+          Eve 35.000000    Lahore   15.0
+        Frank 30.833333   Karachi   22.0

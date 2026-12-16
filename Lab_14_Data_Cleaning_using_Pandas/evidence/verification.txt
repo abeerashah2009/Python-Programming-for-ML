@@ -1,0 +1,16 @@
+Lab 14: Data Cleaning using Pandas
+
+Python: 3.12.3
+Pandas: 2.2.3
+
+PASS: 8 input rows loaded
+PASS: 2 duplicate rows identified
+PASS: Missing values handled
+PASS: dropna comparison: 8 rows to 5
+PASS: Whitespace stripped
+PASS: Price converted to numeric values
+PASS: Columns renamed
+PASS: Duplicates removed
+PASS: 6 clean rows saved in cleaned.csv
+PASS: No missing values remain
+ALL CHECKS PASSED

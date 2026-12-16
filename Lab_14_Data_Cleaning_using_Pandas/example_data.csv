@@ -1,0 +1,9 @@
+Name,Age,City,Price
+Alice ,30,Lahore,$12
+Bob,25, Karachi ,15
+Carol,,Islamabad,$20
+Dave,40,,18
+Bob,25, Karachi ,15
+Eve,35,Lahore,abc
+Alice ,30,Lahore,$12
+Frank,,Karachi,22
