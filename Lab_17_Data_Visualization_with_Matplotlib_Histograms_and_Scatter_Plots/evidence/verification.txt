@@ -1,0 +1,15 @@
+Lab 17: Histograms and Scatter Plots
+
+Python: 3.12.3
+Matplotlib: 3.9.2
+NumPy: 2.0.1
+Pandas: 2.2.2
+
+Task 1: Histogram created and saved as hist.png.
+Task 2: Scatter plot created and saved as scatter.png.
+Correlation: 0.950
+Task 3: Annotated scatter plot saved as annotated.png.
+
+All three PNG images verified at 1000 x 600.
+Python syntax compilation passed.
+ALL TASKS PASSED
