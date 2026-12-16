@@ -1,0 +1,17 @@
+Lab 15: Exploratory Data Analysis with Pandas
+
+Python: 3.12.3
+Pandas: 2.2.3
+Matplotlib: 3.9.2
+Seaborn: 0.13.2
+Scikit-learn: 1.5.2
+
+PASS: Iris dataset created (150 rows, 5 columns)
+PASS: Missing values identified
+PASS: Missing values filled
+PASS: Summary statistics generated
+PASS: Correlation matrix generated
+PASS: Histogram saved
+PASS: Box plot saved
+PASS: Python scripts compiled
+ALL CHECKS PASSED
