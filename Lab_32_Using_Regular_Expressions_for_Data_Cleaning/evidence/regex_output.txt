@@ -1,0 +1,8 @@
+Matched text: 123-456-7890
+Found emails: ['info@example.com', 'support@example.org']
+Cleaned text: Hello This is a sample text Its meant for cleaning
+Standardized phone numbers:
+123-456-7890
+123-456-7890
+123-456-7890
+ALL REGEX LAB TASKS PASSED
