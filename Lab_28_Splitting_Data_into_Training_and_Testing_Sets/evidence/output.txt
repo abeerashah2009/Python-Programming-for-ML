@@ -1,0 +1,25 @@
+TASK 1: TRAIN TEST SPLIT
+Training data shape: (120, 4)
+Testing data shape: (30, 4)
+
+TASK 2: TRAINING VS TESTING
+Total rows: 150
+Original rows: 150
+Overlap: 0
+Training data is used to fit the model.
+Testing data evaluates performance on unseen data.
+Testing helps identify overfitting and check generalization.
+
+TASK 3: SPLIT RATIOS
+90/10: (135, 4) (15, 4)
+80/20: (120, 4) (30, 4)
+70/30: (105, 4) (45, 4)
+
+STRATIFICATION
+Without stratify: [10  9 11]
+With stratify:    [10 10 10]
+0    10
+1    10
+2    10
+
+ALL LAB TASKS PASSED
