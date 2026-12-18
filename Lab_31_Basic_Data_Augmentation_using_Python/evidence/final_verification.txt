@@ -1,0 +1,4 @@
+sample_image.png OK
+out_rotated.png OK
+out_flipped.png OK
+ALL IMAGE CHECKS PASSED

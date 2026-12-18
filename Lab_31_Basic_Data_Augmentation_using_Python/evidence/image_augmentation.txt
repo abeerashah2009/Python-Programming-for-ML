@@ -1,0 +1,4 @@
+Original: (200, 120)
+Rotated: (120, 200)
+Flipped: (200, 120)
+IMAGE AUGMENTATION PASSED

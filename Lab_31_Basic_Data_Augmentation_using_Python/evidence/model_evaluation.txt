@@ -1,0 +1,5 @@
+Model evaluation on the same untouched test set:
+original   n=200 acc=0.944 prec=0.945 rec=0.944
+flipped    n=400 acc=0.869 prec=0.871 rec=0.868
+shifted    n=400 acc=0.905 prec=0.906 rec=0.906
+ALL MODEL EVALUATION TASKS PASSED
