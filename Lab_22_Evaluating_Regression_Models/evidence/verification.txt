@@ -1,0 +1,17 @@
+Lab 22: Evaluating Regression Models
+
+Python: 3.12.3
+Scikit-learn: 1.5.2
+Dataset: 500 samples, 5 features
+Training samples: 400
+Testing samples: 100
+
+Model: Linear Regression
+MSE: 106.33
+RMSE: 10.31
+R2 Score: 0.9911
+
+Actual vs Predicted plot: pred.png
+Python compilation: PASSED
+Automated assertions: PASSED
+ALL CHECKS PASSED

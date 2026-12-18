@@ -1,0 +1,11 @@
+Dataset shape: (500, 5)
+Target shape: (500,)
+Training samples: 400
+Testing samples: 100
+Model trained successfully.
+First 5 actual values: [ -49.52212137   -2.54416639  -14.0915109  -117.6568234    61.79521615]
+First 5 predicted values: [ -38.18113306    6.57923874    7.50202753 -123.27256363   54.64323856]
+Mean Squared Error (MSE): 106.33
+Root Mean Squared Error (RMSE): 10.31
+R-squared (R2): 0.9911
+ALL CHECKS PASSED
