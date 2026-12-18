@@ -1,0 +1,4 @@
+Training samples: 120
+Testing samples: 30
+Accuracy with k=3: 1.0000
+TASK 2 PASSED
