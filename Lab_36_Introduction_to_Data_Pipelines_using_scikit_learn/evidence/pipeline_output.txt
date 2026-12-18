@@ -1,0 +1,18 @@
+Missing values injected: 55
+Pipeline steps: ['preprocessing', 'classifier']
+Cross-validation scores: [0.91666667 1.         0.79166667 1.         0.875     ]
+Mean cross-validation score: 0.92
+Test set score: 0.97
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        10
+  versicolor       0.90      1.00      0.95         9
+   virginica       1.00      0.91      0.95        11
+
+    accuracy                           0.97        30
+   macro avg       0.97      0.97      0.97        30
+weighted avg       0.97      0.97      0.97        30
+
+ALL DATA PIPELINE TASKS PASSED
