@@ -1,0 +1,54 @@
+Dataset shape: (150, 4)
+Features: ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)']
+Classes: [np.str_('setosa'), np.str_('versicolor'), np.str_('virginica')]
+
+Training accuracy: 1.0
+Depth: 5 Leaves: 9
+
+Decision Tree Rules:
+
+|--- petal width (cm) <= 0.80
+|   |--- class: 0
+|--- petal width (cm) >  0.80
+|   |--- petal width (cm) <= 1.75
+|   |   |--- petal length (cm) <= 4.95
+|   |   |   |--- petal width (cm) <= 1.65
+|   |   |   |   |--- class: 1
+|   |   |   |--- petal width (cm) >  1.65
+|   |   |   |   |--- class: 2
+|   |   |--- petal length (cm) >  4.95
+|   |   |   |--- petal width (cm) <= 1.55
+|   |   |   |   |--- class: 2
+|   |   |   |--- petal width (cm) >  1.55
+|   |   |   |   |--- petal length (cm) <= 5.45
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- petal length (cm) >  5.45
+|   |   |   |   |   |--- class: 2
+|   |--- petal width (cm) >  1.75
+|   |   |--- petal length (cm) <= 4.85
+|   |   |   |--- sepal width (cm) <= 3.10
+|   |   |   |   |--- class: 2
+|   |   |   |--- sepal width (cm) >  3.10
+|   |   |   |   |--- class: 1
+|   |   |--- petal length (cm) >  4.85
+|   |   |   |--- class: 2
+
+
+Tree Interpretation:
+Root split feature: petal width (cm)
+Tree depth: 5
+Leaf nodes: 9
+Split criterion: gini
+
+Feature Importance:
+
+          Feature  Importance
+ petal width (cm)    0.922611
+petal length (cm)    0.064056
+ sepal width (cm)    0.013333
+sepal length (cm)    0.000000
+
+TASK 1 PASSED
+TASK 2 PASSED
+TASK 3 PASSED
+ALL LAB TASKS PASSED
