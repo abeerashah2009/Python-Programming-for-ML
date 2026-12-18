@@ -1,0 +1,21 @@
+Lab 23: Introduction to Logistic Regression for Classification
+
+Python: 3.12.3
+Scikit-learn: 1.5.2
+
+Task 1: Iris binary classification dataset loaded.
+Total samples: 100
+Classes: 0 and 1
+
+Task 2: Logistic Regression model trained.
+Training samples: 80
+Testing samples: 20
+Solver: liblinear
+
+Task 3: Predictions and class probabilities generated.
+Probability rows sum to 1: PASS
+Model Accuracy: 1.00
+
+Python compilation: PASS
+Automated assertions: PASS
+ALL CHECKS PASSED
