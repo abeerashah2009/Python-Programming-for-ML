@@ -1,0 +1,3 @@
+Training accuracy: 1.0
+Model saved successfully!
+Model file size: 182.55 KB
