@@ -1,0 +1,13 @@
+https://example.com -> 200 8985 bytes
+http://localhost:8000/products.html -> 200 8755 bytes
+Title: Product Catalog
+H1: '  Product Catalog  '
+
+Cleaned Product Data:
+       name   price  rating
+0  Keyboard   25.50     4.5
+1     Mouse   12.00     4.1
+2   Monitor  180.99     4.7
+
+CSV saved successfully!
+ALL WEB SCRAPING TASKS PASSED
