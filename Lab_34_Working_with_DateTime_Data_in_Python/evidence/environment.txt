@@ -1,0 +1,2 @@
+Python: Python 3.12.3
+Module: datetime (standard library)
