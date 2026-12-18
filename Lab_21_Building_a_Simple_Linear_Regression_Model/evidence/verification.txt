@@ -1,0 +1,22 @@
+Lab 21: Building a Simple Linear Regression Model
+
+Python: 3.12.3
+Scikit-learn: 1.5.2
+NumPy: 2.1.2
+Pandas: 2.2.3
+Matplotlib: 3.9.2
+
+Tasks completed:
+- Loaded California Housing dataset.
+- Inspected dataset and missing values.
+- Split features and target into training and testing sets.
+- Trained LinearRegression model.
+- Generated predictions.
+- Evaluated using MSE and R-squared.
+- Created actual vs predicted scatter plot.
+
+Expected dataset: 20640 rows, 9 columns.
+Expected training rows: 16512.
+Expected testing rows: 4128.
+
+Result: ALL TASKS PASSED

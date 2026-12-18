@@ -1,0 +1,52 @@
+TASK 1: LOAD DATASET
+Dataset shape: (20640, 9)
+
+First five rows:
+    MedInc  HouseAge  AveRooms  ...  Latitude  Longitude  MedHouseVal
+0  8.3252      41.0  6.984127  ...     37.88    -122.23        4.526
+1  8.3014      21.0  6.238137  ...     37.86    -122.22        3.585
+2  7.2574      52.0  8.288136  ...     37.85    -122.24        3.521
+3  5.6431      52.0  5.817352  ...     37.85    -122.25        3.413
+4  3.8462      52.0  6.281853  ...     37.85    -122.25        3.422
+
+[5 rows x 9 columns]
+
+Summary statistics:
+              MedInc      HouseAge  ...     Longitude   MedHouseVal
+count  20640.000000  20640.000000  ...  20640.000000  20640.000000
+mean       3.870671     28.639486  ...   -119.569704      2.068558
+std        1.899822     12.585558  ...      2.003532      1.153956
+min        0.499900      1.000000  ...   -124.350000      0.149990
+25%        2.563400     18.000000  ...   -121.800000      1.196000
+50%        3.534800     29.000000  ...   -118.490000      1.797000
+75%        4.743250     37.000000  ...   -118.010000      2.647250
+max       15.000100     52.000000  ...   -114.310000      5.000010
+
+[8 rows x 9 columns]
+
+Missing values:
+ MedInc         0
+HouseAge       0
+AveRooms       0
+AveBedrms      0
+Population     0
+AveOccup       0
+Latitude       0
+Longitude      0
+MedHouseVal    0
+dtype: int64
+Dataset verification passed
+
+TASK 2: SPLIT DATA
+Train rows: 16512 Test rows: 4128
+Data split verification passed
+
+TASK 3: TRAIN MODEL
+Coefficients: {'MedInc': np.float64(0.4487), 'HouseAge': np.float64(0.0097), 'AveRooms': np.float64(-0.1233), 'AveBedrms': np.float64(0.7831), 'Population': np.float64(-0.0), 'AveOccup': np.float64(-0.0035), 'Latitude': np.float64(-0.4198), 'Longitude': np.float64(-0.4337)}
+Intercept: -37.02327770606409
+
+Mean Squared Error: 0.5558915986952444
+R-squared: 0.5757877060324508
+Model evaluation passed
+
+ALL TASKS PASSED
