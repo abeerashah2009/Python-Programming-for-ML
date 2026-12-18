@@ -1,0 +1,21 @@
+Lab 20: Data Preprocessing with Scikit-learn - Encoding
+
+Python: 3.12.3
+Pandas: 2.2.2
+Scikit-learn: 1.5.1
+
+Task 1: LabelEncoder
+- Encoded Apple, Banana and Cherry.
+- Verified expected integer labels.
+
+Task 2: OneHotEncoder
+- Generated three categorical columns.
+- Verified output shape and one active value per row.
+
+Task 3: Preprocessing Pipeline
+- Used ColumnTransformer.
+- Applied OneHotEncoder to Category.
+- Trained LogisticRegression in a Pipeline.
+- Generated predictions for Apple and Banana.
+
+Result: ALL TASKS PASSED
