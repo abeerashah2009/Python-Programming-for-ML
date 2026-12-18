@@ -1,0 +1,45 @@
+TASK 1: DATASET PREVIEW
+   feature1  feature2  existing_feature   target
+0   10.6094    5.3376            2.2872  44.6150
+1    7.9200    6.4075            7.9909  69.9632
+2   11.5009    5.0906            2.7838  49.8647
+3   11.8811    5.6439            9.1957  94.8848
+4    6.0979    2.9498            6.9064  39.8648
+
+Dataset shape: (200, 4)
+
+Pairplot saved: pair.png
+
+TASK 2.1: TRANSFORMED FEATURES
+   existing_feature  feature_square  feature_log  feature_sqrt
+0            2.2872        5.231284     1.190036      1.512349
+1            7.9909       63.854483     2.196213      2.826818
+2            2.7838        7.749542     1.330729      1.668472
+
+TASK 2.2: FEATURE COLUMNS
+['feature1', 'feature2', 'existing_feature', 'target', 'feature_square', 'feature_log', 'feature_sqrt', 'feature_interaction']
+
+TASK 3.1: CORRELATION WITH TARGET
+target                 1.000000
+feature_square         0.811917
+existing_feature       0.787318
+feature_sqrt           0.754832
+feature_log            0.728677
+feature_interaction    0.619127
+feature1               0.476833
+feature2               0.380414
+Name: target, dtype: float64
+
+Correlation heatmap saved: corr.png
+
+TASK 3.2: RANDOM FOREST FEATURE IMPORTANCE
+            feature  importance
+feature_interaction    0.307400
+   existing_feature    0.195134
+        feature_log    0.176288
+       feature_sqrt    0.153156
+     feature_square    0.147546
+           feature1    0.010411
+           feature2    0.010065
+
+ALL FEATURE ENGINEERING TASKS PASSED
