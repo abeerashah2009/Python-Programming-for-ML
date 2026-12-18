@@ -1,0 +1,6 @@
+Bagging Classifier Accuracy: 1.00
+Single Decision Tree Accuracy: 1.00
+Difference (bagging - single tree): 0.00
+5-fold CV single tree: 0.953
+5-fold CV bagging:     0.953
+ALL BAGGING TASKS PASSED
