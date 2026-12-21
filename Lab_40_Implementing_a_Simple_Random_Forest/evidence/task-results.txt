@@ -1,0 +1,23 @@
+Samples: 150 Features: 4
+Train: 105 Test: 45
+Accuracy: 1.0
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00        19
+           1       1.00      1.00      1.00        13
+           2       1.00      1.00      1.00        13
+
+    accuracy                           1.00        45
+   macro avg       1.00      1.00      1.00        45
+weighted avg       1.00      1.00      1.00        45
+
+Confusion Matrix:
+[[19  0  0]
+ [ 0 13  0]
+ [ 0  0 13]]
+             feature  importance
+3   petal width (cm)    0.433982
+2  petal length (cm)    0.417308
+0  sepal length (cm)    0.104105
+1   sepal width (cm)    0.044605
