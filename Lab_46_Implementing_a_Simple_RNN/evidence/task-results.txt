@@ -1,0 +1,21 @@
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Model: "sequential"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ simple_rnn (SimpleRNN)          │ (None, 10)             │           120 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 1)              │            11 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 131 (524.00 B)
+ Trainable params: 131 (524.00 B)
+ Non-trainable params: 0 (0.00 B)
+Train: (792, 10, 1) (792, 1)
+Test:  (198, 10, 1) (198, 1)
+Test MSE: 0.000081
+idx  target     prediction
+0    +0.1752   +0.1670
+1    +0.2367   +0.2267
+2    +0.2973   +0.2873
+3    +0.3568   +0.3488
+4    +0.4148   +0.4106
