@@ -1,0 +1,15 @@
+Python 3.12.3
+Name: tensorflow
+Version: 2.17.1
+Name: numpy
+Version: 1.26.4
+Name: lapack-lite
+Name: tempita
+Name: dragon4
+Name: libdivide
+Name: Meson
+Name: spin
+Name: OpenBLAS
+Name: LAPACK
+Name: GCC runtime library
+Name: libquadmath
