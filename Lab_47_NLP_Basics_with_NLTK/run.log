@@ -1,0 +1,5 @@
+Sentences: ['Natural Language Processing (NLP) enables computers to understand and communicate in human language.', "It's an exciting field!"]
+Tokens: ['Natural', 'Language', 'Processing', '(', 'NLP', ')', 'enables', 'computers', 'to', 'understand', 'and', 'communicate', 'in', 'human', 'language', '.', 'It', "'s", 'an', 'exciting', 'field', '!']
+Filtered: ['Natural', 'Language', 'Processing', '(', 'NLP', ')', 'enables', 'computers', 'understand', 'communicate', 'human', 'language', '.', "'s", 'exciting', 'field', '!']
+Stems: ['natur', 'languag', 'process', '(', 'nlp', ')', 'enabl', 'comput', 'understand', 'commun', 'human', 'languag', '.', "'s", 'excit', 'field', '!']
+Lemmas: ['natural', 'language', 'processing', '(', 'nlp', ')', 'enables', 'computer', 'understand', 'communicate', 'human', 'language', '.', "'s", 'exciting', 'field', '!']

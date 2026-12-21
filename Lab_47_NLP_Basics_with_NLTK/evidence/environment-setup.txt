@@ -1,0 +1,5 @@
+Lab 47 - NLTK Environment
+Python 3.12.3
+Name: nltk
+Version: 3.9.1
+NLTK data: ['/home/ubuntu/nltk_data', '/home/ubuntu/nltk-lab/venv/nltk_data', '/home/ubuntu/nltk-lab/venv/share/nltk_data', '/home/ubuntu/nltk-lab/venv/lib/nltk_data', '/usr/share/nltk_data', '/usr/local/share/nltk_data', '/usr/lib/nltk_data', '/usr/local/lib/nltk_data']
