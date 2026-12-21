@@ -1,0 +1,10 @@
+Fitting 5 folds for each of 32 candidates, totalling 160 fits
+Best Parameters: {'C': 1, 'gamma': 1, 'kernel': 'linear'}
+Best Cross-Validation Accuracy: 0.96
+                                      params  mean_test_score  std_test_score  rank_test_score
+ {'C': 1, 'gamma': 0.01, 'kernel': 'linear'}         0.958333        0.045644                1
+  {'C': 1, 'gamma': 0.1, 'kernel': 'linear'}         0.958333        0.045644                1
+       {'C': 1, 'gamma': 1, 'kernel': 'rbf'}         0.958333        0.064550                1
+{'C': 1, 'gamma': 0.001, 'kernel': 'linear'}         0.958333        0.045644                1
+    {'C': 1, 'gamma': 1, 'kernel': 'linear'}         0.958333        0.045644                1
+Test Set Accuracy: 1.00
