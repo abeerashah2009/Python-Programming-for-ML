@@ -1,0 +1,31 @@
+Lab 45 - CNN Classification Analysis
+
+Dataset: MNIST handwritten digits
+Training images: 60,000
+Testing images: 10,000
+Image dimensions: 28 x 28 grayscale
+CNN architecture: 3 Conv2D layers, 2 MaxPooling2D layers,
+Flatten layer, Dense(64), Dense(10).
+
+Training configuration:
+Optimizer: Adam
+Loss: Sparse categorical crossentropy
+Epochs: 5
+Batch size: 128
+
+Final results:
+Training accuracy: 0.9917
+Validation accuracy: 0.9888
+Test accuracy: 0.9888
+Test loss: 0.0356
+Total parameters: 93,322
+
+Analysis:
+The CNN learned useful image features through convolutional
+layers and reduced spatial dimensions using max pooling.
+The final test accuracy of 98.88% demonstrates strong
+classification performance on handwritten digits.
+
+Conclusion:
+The CNN was successfully built, trained, and evaluated
+using Keras and the MNIST dataset.
