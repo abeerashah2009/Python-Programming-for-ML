@@ -1,0 +1,18 @@
+epoch loss val_loss
+1 0.5178 0.4853
+2 0.3871 0.4396
+3 0.3461 0.3888
+4 0.3191 0.3732
+5 0.2989 0.3585
+6 0.2825 0.3578
+7 0.2687 0.3492
+8 0.2563 0.3536
+9 0.2447 0.3567
+10 0.2349 0.3545
+final accuracy: 0.9122
+final val_accuracy: 0.8763
+final loss: 0.2349
+final val_loss: 0.3545
+accuracy gap (train - val): 0.0359
+loss gap (val - train): 0.1196
+best val_loss epoch: 7

@@ -1,0 +1,27 @@
+Lab 44 - Task 3: Convergence Analysis
+
+1. Loss curve interpretation:
+Training loss decreased consistently from 0.5178 to 0.2349.
+Validation loss decreased until epoch 7, reaching its minimum of 0.3492.
+After epoch 7, validation loss increased slightly to 0.3545.
+This indicates mild overfitting in the later epochs.
+
+2. Accuracy curve interpretation:
+Final training accuracy: 0.9122
+Final validation accuracy: 0.8763
+Accuracy gap: 0.0359 (3.59%)
+The small gap indicates reasonably good generalization.
+
+3. Case study:
+If training accuracy increases sharply while validation accuracy plateaus,
+the model may be overfitting. Dropout and L2 regularization can reduce
+overfitting. EarlyStopping with patience=2 and restore_best_weights=True
+can stop training when validation performance stops improving.
+Data augmentation can also improve generalization.
+
+4. Conclusion:
+The model achieved good training and validation accuracy.
+The best validation loss occurred at epoch 7.
+A small amount of overfitting appeared after epoch 7.
+Early stopping around the best validation-loss epoch could improve
+training efficiency and help retain the best model weights.
