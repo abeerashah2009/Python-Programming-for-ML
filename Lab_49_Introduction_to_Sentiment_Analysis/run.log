@@ -1,0 +1,30 @@
+/home/ubuntu/mlenv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:455: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+Dataset shape: (2000, 2)
+Sentiment distribution:
+sentiment
+0    1000
+1    1000
+Name: count, dtype: int64
+Cleaned sample: plot two teen couples go church party drink drive get accident one guys dies girlfriend continues se
+Train: 1600 Test: 400
+TF-IDF matrix: (1600, 5000)
+Model trained
+POSITIVE -> A wonderful, moving film with brilliant acting
+NEGATIVE -> A boring, terrible movie and a waste of time
+Accuracy: 0.8475
+Precision: 0.8293838862559242
+Recall: 0.875
+F1-score: 0.851581508515815
+
+Classification Report:
+
+              precision    recall  f1-score   support
+
+           0       0.87      0.82      0.84       200
+           1       0.83      0.88      0.85       200
+
+    accuracy                           0.85       400
+   macro avg       0.85      0.85      0.85       400
+weighted avg       0.85      0.85      0.85       400
+

@@ -1,0 +1,10 @@
+Lab 49 - Environment Setup
+Python 3.12.3
+Name: numpy
+Version: 2.5.5
+Name: pandas
+Version: 3.1.2
+Name: scikit-learn
+Version: 1.5.2
+Name: nltk
+Version: 3.9.1
