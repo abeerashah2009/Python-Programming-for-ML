@@ -1,0 +1,8 @@
+Lab 48 - Environment Setup
+Python 3.12.3
+Name: scikit-learn
+Version: 1.5.2
+Name: pandas
+Version: 2.2.3
+Name: numpy
+Version: 2.5.5

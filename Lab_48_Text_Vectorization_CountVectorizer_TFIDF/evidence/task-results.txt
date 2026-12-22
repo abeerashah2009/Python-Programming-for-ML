@@ -1,0 +1,19 @@
+Vocabulary size: 14
+Vocabulary: ['an', 'analysis', 'data', 'field', 'interesting', 'involves', 'is', 'learning', 'machine', 'of', 'part', 'science', 'text', 'understanding']
+
+Vectorized Data (Counts):
+   an  analysis  data  field  interesting  involves  is  learning  machine  of  part  science  text  understanding
+0   1         1     0      1            1         0   1         0        0   0     0        0     1              0
+1   0         0     1      0            0         0   1         1        1   1     1        1     0              0
+2   0         1     1      0            0         1   0         0        0   0     0        0     1              1
+
+TF-IDF Matrix:
+     an  analysis   data  field  interesting  involves     is  learning  machine     of   part  science   text  understanding
+0  0.46     0.349  0.000   0.46         0.46     0.000  0.349     0.000    0.000  0.000  0.000    0.000  0.349          0.000
+1  0.00     0.000  0.307   0.00         0.00     0.000  0.307     0.403    0.403  0.403  0.403    0.403  0.000          0.000
+2  0.00     0.394  0.394   0.00         0.00     0.517  0.000     0.000    0.000  0.000  0.000    0.000  0.394          0.517
+
+TF-IDF weight for 'text' in document 0: 0.349
+
+Same TF-IDF from TfidfVectorizer: True
+All Lab 48 checks passed.
