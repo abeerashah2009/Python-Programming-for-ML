@@ -1,0 +1,20 @@
+Samples: 150 Features: 4
+Classes: [np.str_('setosa'), np.str_('versicolor'), np.str_('virginica')]
+Missing values:
+ sepal length (cm)    0
+sepal width (cm)     0
+petal length (cm)    0
+petal width (cm)     0
+target               0
+dtype: int64
+Duplicate rows: 1
+Rows after removing duplicates: 149
+Training completed successfully.
+Training samples: 119
+Testing samples: 30
+Accuracy: 1.0000
+Confusion matrix (rows=actual, columns=predicted):
+[[10  0  0]
+ [ 0  9  0]
+ [ 0  0 11]]
+Saved cm.png

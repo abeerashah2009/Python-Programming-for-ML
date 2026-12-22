@@ -1,0 +1,11 @@
+Lab 50 - Environment Setup
+Tue Dec 22 07:39:57 UTC 2026
+Python 3.12.3
+Name: scikit-learn
+Version: 1.5.2
+Name: pandas
+Version: 2.2.3
+Name: seaborn
+Version: 0.13.2
+Name: matplotlib
+Version: 3.9.2
